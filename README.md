@@ -7,3 +7,5 @@
 ![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076/cxdbk/makefun-toaster-excuse-20261226/reward.svg)
 
 Bounty: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076
+
+[make.fun bounty](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076)
